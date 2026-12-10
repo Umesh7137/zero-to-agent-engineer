@@ -5,3 +5,6 @@
 #   She said "hello" and left.
 #   Path: C:\Users\new
 #   Name	Score          <- that gap is a TAB
+print("She said "hello" and left")
+print("Path: C:\Users\new")
+print("Name	Score")
