@@ -30,3 +30,4 @@ contact["phone"] = "555-0182"
 print("Fields:", len(contact))
 print("Phone:", contact["phone"])
 print("Has fax:", "fax" in contact)
+
