@@ -4,3 +4,9 @@ words = ["apple", "banana", "apple", "cherry", "banana", "apple"]
 #   apple: 3
 #   banana: 2
 #   cherry: 1
+
+words = ["apple", "banana", "apple", "cherry", "banana", "apple"]
+
+print("apple:", words.count("apple"))
+print("banana:", words.count("banana"))
+print("cherry:", words.count("cherry"))
