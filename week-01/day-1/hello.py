@@ -6,6 +6,6 @@
 #   3. one line on why you are doing this course
 #
 # Delete these comments when you are done.
-print(Hello, World)
-print(your name: umesh)
-print(this is my ambition)
+print("Hello, World")
+print("your name: umesh")
+print("this is my ambition")
