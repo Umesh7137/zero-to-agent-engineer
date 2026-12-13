@@ -9,3 +9,24 @@
 summary_line MUST call price_label rather than formatting the money itself.
 There is a test for that.
 """
+
+
+
+
+
+def price_label(amount):
+    return f"${amount:.2f}"
+
+
+def initials(first, last):
+    return f"{first[0]}.{last[0]}."
+
+
+def summary_line(name, amount):
+    return f"{name:<12} {price_label(amount)}"
+
+
+# Example usage
+print(price_label(4.5))
+print(initials("Ana", "Smith"))
+print(summary_line("Ana", 4.5))
